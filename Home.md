@@ -48,3 +48,27 @@ $ git push -o origin --all
 $ git push -o origin --tags
 
 ```
+
+Con esta insturccion vemos origin 
+
+``` sh
+$ git remote -v
+```
+
+![imagen](https://user-images.githubusercontent.com/71660964/96150599-d4403780-0f0a-11eb-80cb-1e5f5aca47d4.png)
+
+Creamos varios artículos en el index.html
+
+![imagen](https://user-images.githubusercontent.com/71660964/96150468-ae1a9780-0f0a-11eb-9947-e2c261549918.png)
+
+ahora vamos a crear el commit , esta vez no lo subimos todavía al proyecto
+
+![imagen](https://user-images.githubusercontent.com/71660964/96151024-444ebd80-0f0b-11eb-9356-34f2be1d7ee2.png)
+
+Creamos una hoja de estilos.css llamada style.css
+
+![imagen](https://user-images.githubusercontent.com/71660964/96151628-ed95b380-0f0b-11eb-8d26-a92ab81422bd.png)
+
+y realizamos el seguimiento y un commit
+
+![imagen](https://user-images.githubusercontent.com/71660964/96151839-29c91400-0f0c-11eb-849a-6f08036cca29.png)
