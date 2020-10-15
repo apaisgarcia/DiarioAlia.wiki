@@ -49,7 +49,7 @@ $ git push -o origin --tags
 
 ```
 
-Con esta insturccion vemos origin 
+Con esta instrucción vemos origin 
 
 ``` sh
 $ git remote -v
