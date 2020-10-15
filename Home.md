@@ -76,10 +76,10 @@ y realizamos el seguimiento y un commit
 $ git add style.css
 $ git commit -m "añadimos .css del html y body"
 ```
-_En alguna ocasión puedo utilizar _
+**_En alguna ocasión puedo utilizar_**
 ``` sh
 $ git add .
 ```
-_Esto se utiliza cuando quiero subir varios archivos y así no los nombro uno por uno._
+**_Esto se utiliza cuando quiero subir varios archivos y así no los nombro uno por uno._**
 
 ![imagen](https://user-images.githubusercontent.com/71660964/96151839-29c91400-0f0c-11eb-849a-6f08036cca29.png)
