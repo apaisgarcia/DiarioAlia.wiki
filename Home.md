@@ -83,3 +83,11 @@ $ git add .
 **_Esto se utiliza cuando quiero subir varios archivos y así no los nombro uno por uno._**
 
 ![imagen](https://user-images.githubusercontent.com/71660964/96151839-29c91400-0f0c-11eb-849a-6f08036cca29.png)
+
+Modificamos el archivo
+
+![imagen](https://user-images.githubusercontent.com/71660964/96152851-487bda80-0f0d-11eb-845a-4a9936e9c135.png)
+
+Creamos un commit con las nuevas modificaciones
+
+![imagen](https://user-images.githubusercontent.com/71660964/96153098-92fd5700-0f0d-11eb-96aa-8624285a67c8.png)
