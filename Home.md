@@ -31,3 +31,8 @@ ahora vamos a subir otro commit con la cabecera
 volvemos a realizar lo mismo que hicimos anteriormente
 
 ![imagen](https://user-images.githubusercontent.com/71660964/96146760-f0da7080-0f06-11eb-9e0d-ae44c350def2.png)
+ Este sería el nuevo código del index.html
+
+![imagen](https://user-images.githubusercontent.com/71660964/96147523-b2918100-0f07-11eb-8de9-b9ac506c8414.png)
+Añadimos el nuevo archivo
+![imagen](https://user-images.githubusercontent.com/71660964/96147951-1156fa80-0f08-11eb-8ee0-369abccff642.png)
