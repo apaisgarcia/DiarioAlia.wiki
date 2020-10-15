@@ -10,4 +10,4 @@ Y una carpeta en mi ordenador donde guardaremos los archivos del proyecto
 
 Creamos un archivo llamado index.html (mostramos archivo)
 
-![imagen](https://user-images.githubusercontent.com/71660964/96143422-5cbada00-0f03-11eb-89c2-0f2fbf5e6170.png)
+![imagen](https://user-images.githubusercontent.com/71660964/96143798-bfac7100-0f03-11eb-9cb7-500639c6f3e1.png)
