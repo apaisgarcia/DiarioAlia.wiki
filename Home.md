@@ -28,5 +28,6 @@ ahora vamos a subir otro commit con la cabecera
 
 ![imagen](https://user-images.githubusercontent.com/71660964/96146554-b40e7980-0f06-11eb-9677-9261a383a77f.png)
 
+volvemos a realizar lo mismo que hicimos anteriormente
 
 ![imagen](https://user-images.githubusercontent.com/71660964/96146760-f0da7080-0f06-11eb-9e0d-ae44c350def2.png)
