@@ -40,3 +40,11 @@ volvemos a realizar lo mismo que hicimos anteriormente
 ![imagen](https://user-images.githubusercontent.com/71660964/96147523-b2918100-0f07-11eb-8de9-b9ac506c8414.png)
 Añadimos el nuevo archivo
 ![imagen](https://user-images.githubusercontent.com/71660964/96147951-1156fa80-0f08-11eb-8ee0-369abccff642.png)
+
+Tambien se pueden subir todos los archivos a la rama utilizando este código
+
+```sh
+$ git push -o origin --all
+$ git push -o origin --tags
+
+```
