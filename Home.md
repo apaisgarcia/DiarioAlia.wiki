@@ -25,3 +25,8 @@ $ git push origin master
 ![imagen](https://user-images.githubusercontent.com/71660964/96145333-62192400-0f05-11eb-96ee-d6c1c2228e9d.png)
 
 ahora vamos a subir otro commit con la cabecera
+
+![imagen](https://user-images.githubusercontent.com/71660964/96146554-b40e7980-0f06-11eb-9677-9261a383a77f.png)
+
+
+![imagen](https://user-images.githubusercontent.com/71660964/96146760-f0da7080-0f06-11eb-9e0d-ae44c350def2.png)
