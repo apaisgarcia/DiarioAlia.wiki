@@ -11,3 +11,14 @@ Y una carpeta en mi ordenador donde guardaremos los archivos del proyecto
 Creamos un archivo llamado index.html (mostramos archivo)
 
 ![imagen](https://user-images.githubusercontent.com/71660964/96143798-bfac7100-0f03-11eb-9cb7-500639c6f3e1.png)
+
+ahora vamos a crear el primer commit, para ello tenemos que iniciar git,  hacerle seguimiento al archivo que queremos subir....
+``sh
+$ git init
+$ git status
+$ git add index.html
+$ git commit -m "Esqueleto básico index.html"
+$ git remote add origin https://github.com/apaisgarcia/DiarioAlia.git
+$ git push origin master
+```
+![imagen](https://user-images.githubusercontent.com/71660964/96145333-62192400-0f05-11eb-96ee-d6c1c2228e9d.png)
