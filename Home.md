@@ -19,6 +19,10 @@ $ git init
 $ git status
 $ git add index.html
 $ git commit -m "Esqueleto básico index.html"
+
+```
+### Aquí subimos a GitHub los commits que creamos
+```sh
 $ git remote add origin https://github.com/apaisgarcia/DiarioAlia.git
 $ git push origin master
 ```
