@@ -225,3 +225,30 @@ y vemos todo el código unificado
 ![imagen](https://user-images.githubusercontent.com/71660964/96249973-55043f80-0fae-11eb-92b0-c624c744bc67.png)
 
 # Ahora desde github.com
+
+creamos una rama desde el entorno gŕafico de GitHub
+
+![imagen](https://user-images.githubusercontent.com/71660964/96284010-4da85a80-0fdd-11eb-8e65-865f9be3d391.png)
+
+Hago una modificación en el archivo style.css  (elimino los comentarios de  bordes)
+
+![imagen](https://user-images.githubusercontent.com/71660964/96284557-04a4d600-0fde-11eb-8b0c-e643171b64f6.png)
+
+![imagen](https://user-images.githubusercontent.com/71660964/96284260-9fe97b80-0fdd-11eb-9f30-e6a8f257489e.png)
+
+![imagen](https://user-images.githubusercontent.com/71660964/96284522-f8b91400-0fdd-11eb-824f-260f4c4b9bb9.png)
+Hago un cambio en el index.html , Pongo como título "Diari Alia"
+![imagen](https://user-images.githubusercontent.com/71660964/96284747-5188ac80-0fde-11eb-89a2-201e5d0010cb.png)
+y creo el commit
+![imagen](https://user-images.githubusercontent.com/71660964/96284893-83017800-0fde-11eb-8ee0-452b5c5d4bcf.png)
+
+elimino la C (del copyrigth ) y cambio el año 2012 por 2018
+
+![imagen](https://user-images.githubusercontent.com/71660964/96285521-5d28a300-0fdf-11eb-9175-4041fe5b5876.png)
+
+Creo una tag
+
+![imagen](https://user-images.githubusercontent.com/71660964/96285637-80ebe900-0fdf-11eb-884e-bc227d60fb17.png)
+
+
+
