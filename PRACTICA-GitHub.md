@@ -1,4 +1,4 @@
-# PRACTICA
+# PCreación de una página Web utlizando Herramientas de Git y GitHub
 
 Creamos un nuevo repositorio en GitHub llamado DiarioAlia
 
