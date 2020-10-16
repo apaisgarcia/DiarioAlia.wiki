@@ -128,7 +128,9 @@ Hacemos un commit indicándolo
 
 ![imagen](https://user-images.githubusercontent.com/71660964/96243635-4c5b3b80-0fa5-11eb-8398-6eda884c933b.png)
 
-Actulaizamos GitHub con todos nuestros cambios
+**_Observamos que al utilizar git add . -> tambien añadimos la carpeta de imagenes_**
+
+Actulalizamos en GitHub con todos nuestros cambios 
 
 ```sh
 $ git push origin master
