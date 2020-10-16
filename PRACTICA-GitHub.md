@@ -223,3 +223,5 @@ Desde GitHub confirmo el Pull request y le doy autorización a la fusión de dat
 y vemos todo el código unificado 
 
 ![imagen](https://user-images.githubusercontent.com/71660964/96249973-55043f80-0fae-11eb-92b0-c624c744bc67.png)
+
+# Ahora desde github.com
