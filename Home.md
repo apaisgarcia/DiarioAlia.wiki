@@ -92,4 +92,46 @@ Creamos un commit con las nuevas modificaciones
 
 ![imagen](https://user-images.githubusercontent.com/71660964/96153098-92fd5700-0f0d-11eb-96aa-8624285a67c8.png)
 
-# Estoy en el punto 19
+Ponemos el logo en la barra izquierda, para ello creamos una carpeta llamada images
+![imagen](https://user-images.githubusercontent.com/71660964/96241737-dfdf3d00-0fa2-11eb-8dde-c55186b7ab52.png)
+![imagen](https://user-images.githubusercontent.com/71660964/96241877-0e5d1800-0fa3-11eb-8f34-168094082de5.png)
+
+Añadimos el commit al proyecto -> 
+
+![imagen](https://user-images.githubusercontent.com/71660964/96241990-3b112f80-0fa3-11eb-9b10-c45f19eb55ac.png)
+
+Modificamos el css añadiendo datos al section
+![imagen](https://user-images.githubusercontent.com/71660964/96242454-c38fd000-0fa3-11eb-9d59-ba6e4ba36ab7.png)
+
+Y añadimos el commit
+
+![imagen](https://user-images.githubusercontent.com/71660964/96242578-e621e900-0fa3-11eb-8771-21d69fe71b76.png)
+
+Añadimos al css la parte del pie de página 
+
+![imagen](https://user-images.githubusercontent.com/71660964/96242780-2719fd80-0fa4-11eb-9227-8eb93515aa8d.png)
+
+Y añadimos un commit indicado los nuevos cambios
+
+```sh
+$ git add style.css
+$ git commit -m " añadimos footer al css"
+```
+
+![imagen](https://user-images.githubusercontent.com/71660964/96242931-5af52300-0fa4-11eb-8950-b2f7f42537a9.png)
+
+Realizamos cambios en el css 
+
+![imagen](https://user-images.githubusercontent.com/71660964/96243403-fedece80-0fa4-11eb-81c4-771abbc272d9.png)
+
+Hacemos un commit indicándolo
+
+![imagen](https://user-images.githubusercontent.com/71660964/96243635-4c5b3b80-0fa5-11eb-8398-6eda884c933b.png)
+
+Actulaizamos GitHub con todos nuestros cambios
+
+```sh
+$ git push origin master
+
+```
+![imagen](https://user-images.githubusercontent.com/71660964/96243849-96dcb800-0fa5-11eb-873b-9748d86b2f7a.png)
