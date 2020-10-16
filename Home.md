@@ -209,3 +209,15 @@ ahora vamos a Actualizar la página, para subir todos nuestros cambios
 ![imagen](https://user-images.githubusercontent.com/71660964/96248649-2a18ec00-0fac-11eb-8343-00e25d1c587c.png)
 
 ahora vamos a confirmar los cambios en GitHub
+
+
+![imagen](https://user-images.githubusercontent.com/71660964/96248795-677d7980-0fac-11eb-8bba-8338a6c1d6f9.png)
+
+![imagen](https://user-images.githubusercontent.com/71660964/96249067-e7a3df00-0fac-11eb-8614-ae21905ac3b9.png)
+
+Desde GitHub confirmo el Pull request y le doy autorización a la fusión de datos 
+
+
+![imagen](https://user-images.githubusercontent.com/71660964/96249854-1f5f5680-0fae-11eb-9061-355cc6a47a53.png)
+
+![imagen](https://user-images.githubusercontent.com/71660964/96249973-55043f80-0fae-11eb-92b0-c624c744bc67.png)
