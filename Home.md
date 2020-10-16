@@ -137,3 +137,75 @@ $ git push origin master
 
 ```
 ![imagen](https://user-images.githubusercontent.com/71660964/96243849-96dcb800-0fa5-11eb-873b-9748d86b2f7a.png)
+
+###Vemos los cambios en GitHub
+
+![imagen](https://user-images.githubusercontent.com/71660964/96244492-6a756b80-0fa6-11eb-98f1-8d06f9a80857.png)
+
+![imagen](https://user-images.githubusercontent.com/71660964/96244408-52055100-0fa6-11eb-93eb-673285a5cff7.png)
+
+_**Etiquetas -> Se utilizan para marcar puntos específicos del historial como importantes**_
+
+```sh
+$ git tag -a v1.0 -m "Versión 1.0"
+```
+![imagen](https://user-images.githubusercontent.com/71660964/96245531-b543b300-0fa7-11eb-96cc-4db09c96ac34.png)
+
+Para ver si tengo etiquetas y enseñar se puede utilizar 
+```sh
+$ git tag 
+```
+```sh
+$ git show v1.0
+```
+![imagen](https://user-images.githubusercontent.com/71660964/96246051-621e3000-0fa8-11eb-8a6b-a97d41333d79.png)
+
+Creamos una rama y nos posicionamos en ella
+
+```sh
+$ git branch develop
+$ git checkout develop
+```
+
+![imagen](https://user-images.githubusercontent.com/71660964/96246354-cccf6b80-0fa8-11eb-8618-1efdb3dd023a.png)
+
+Creamos una carpeta llamada imagenes
+
+```sh
+$ mkdir imagenes
+
+```
+y metemos la foto del logo.png y realizamos un commit 
+
+![imagen](https://user-images.githubusercontent.com/71660964/96247019-cb527300-0fa9-11eb-87a3-a3e16eaaf753.png)
+
+Creamos un directorio llamado CSS y movemos a esa carpeta el archivo style.css
+
+```sh
+$ mkdir css
+$ mv style.css css
+```
+![imagen](https://user-images.githubusercontent.com/71660964/96247395-5cc1e500-0faa-11eb-8980-bff9f3980a5e.png)
+
+Hacemos un git status para observar como está la carpeta
+
+```sh
+$ git status
+
+```
+
+![imagen](https://user-images.githubusercontent.com/71660964/96247581-9a267280-0faa-11eb-9e83-e88bd1c4fc59.png)
+
+Realizamos un commit con los nuevos cambios
+
+![imagen](https://user-images.githubusercontent.com/71660964/96247784-e07bd180-0faa-11eb-9fc6-124a110b5a5e.png)
+
+Añadimos un commit con la nueva organización , ya que cambiamos en el index.html para que salga la foto que está guardada en la actualidad en la carpeta imagenes.
+
+![imagen](https://user-images.githubusercontent.com/71660964/96248317-abbc4a00-0fab-11eb-9fbf-d70e518e4d22.png)
+
+ahora vamos a Actualizar la página, para subir todos nuestros cambios
+
+![imagen](https://user-images.githubusercontent.com/71660964/96248649-2a18ec00-0fac-11eb-8343-00e25d1c587c.png)
+
+ahora vamos a confirmar los cambios en GitHub
