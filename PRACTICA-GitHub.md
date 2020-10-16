@@ -248,7 +248,20 @@ elimino la C (del copyrigth ) y cambio el año 2012 por 2018
 
 Creo una tag
 
-![imagen](https://user-images.githubusercontent.com/71660964/96285637-80ebe900-0fdf-11eb-884e-bc227d60fb17.png)
+Creamos una etiqueta con la versión 1.1
+
+![imagen](https://user-images.githubusercontent.com/71660964/96287022-96faa900-0fe1-11eb-96ad-ba3ea1abb294.png)
+
+![imagen](https://user-images.githubusercontent.com/71660964/96287261-f5278c00-0fe1-11eb-96bc-2a6d955568bb.png)
+
+![imagen](https://user-images.githubusercontent.com/71660964/96287349-16887800-0fe2-11eb-9bf7-aa312929bc9e.png)
+
+y lo confirmo 
+
+![imagen](https://user-images.githubusercontent.com/71660964/96287402-2acc7500-0fe2-11eb-81b2-426075476b12.png)
+Queda así GitHub
+
+![imagen](https://user-images.githubusercontent.com/71660964/96287462-45065300-0fe2-11eb-8f42-c14b57c442fa.png)
 
 
 
