@@ -271,7 +271,7 @@ Queda de esta manera..
 
 ![imagen](https://user-images.githubusercontent.com/71660964/96334123-9c520500-106e-11eb-8505-057d541291ae.png)
 
-_Observamos que deja la opción de restaurarla, si quisieramos en algún momento hacerlo_
+_Observamos que deja la opción de restaurarla, si quisieramos hacerlo en algún momento_
 
 Creamos una etiqueta v1.2
 ![imagen](https://user-images.githubusercontent.com/71660964/96334178-fd79d880-106e-11eb-8c02-dda9a0a15779.png)
