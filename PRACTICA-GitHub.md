@@ -1,42 +1,4 @@
-Creamos un nuevo fichero llamado DOCUMENT.MD (con toda la tarea realizada hasta ahora)
-
-![imagen](https://user-images.githubusercontent.com/71660964/96334324-25b60700-1070-11eb-8d28-ac7e157ef3e9.png)
-
-![imagen](https://user-images.githubusercontent.com/71660964/96334271-c35d0680-106f-11eb-9f8c-37e87150bb27.png)
-
-![imagen](https://user-images.githubusercontent.com/71660964/96334310-0b7c2900-1070-11eb-897d-5ffc891c062b.png)
-
-queda el proyecto de esta manera 
-
-![imagen](https://user-images.githubusercontent.com/71660964/96334340-4c743d80-1070-11eb-8547-be91031972a6.png)
-
-Ahora vamos a crear una  **gh-page** 
-
-**_Esto crea una rama de código especial llamada gh-pages que es publicada en una ubicación especial_**
-
-![imagen](https://user-images.githubusercontent.com/71660964/96335111-48e3b500-1076-11eb-9dc0-283b5cd09880.png)
-
-Vemos como queda la rama y el respositorio
-![imagen](https://user-images.githubusercontent.com/71660964/96335220-77ae5b00-1077-11eb-8132-7670141a7a84.png)
-```sh
- $ https://apaisgarcia.github.io/DiarioAlia/
-```
-Creamos en master el archivo README.md
-
-![imagen](https://user-images.githubusercontent.com/71660964/96335439-de804400-1078-11eb-8229-bcd55f7b8c01.png)
-
-![imagen](https://user-images.githubusercontent.com/71660964/96335600-1cca3300-107a-11eb-9bd3-bfbfddfb14eb.png)
-
-
-**Como podemos ver el enlace ?**
-![imagen](https://user-images.githubusercontent.com/71660964/96335636-64e95580-107a-11eb-83c0-f6eb188d5a0f.png)
-
-![imagen](https://user-images.githubusercontent.com/71660964/96335659-77638f00-107a-11eb-9801-bdfb56ec9a29.png)
-
-Y así queda el enlace si lo abres :
-![imagen](https://user-images.githubusercontent.com/71660964/96335749-08d30100-107b-11eb-8292-a81b14c1045d.png)
-
-**_**Anotación: En algunos ordenadores deja el logo a la izquierda y la escritura a la derecha._**# Creación de una página Web utlizando Herramientas de Git y GitHub
+Creación de una página Web utlizando Herramientas de Git y GitHub
 
 Creamos un nuevo repositorio en GitHub llamado DiarioAlia
 
@@ -315,4 +277,42 @@ Creamos una etiqueta v1.2
 ![imagen](https://user-images.githubusercontent.com/71660964/96334178-fd79d880-106e-11eb-8c02-dda9a0a15779.png)
 Vemos como queda
 ![imagen](https://user-images.githubusercontent.com/71660964/96334190-1d110100-106f-11eb-90c6-c8924fc139c6.png)
+Creamos un nuevo fichero llamado DOCUMENT.MD (con toda la tarea realizada hasta ahora)
 
+![imagen](https://user-images.githubusercontent.com/71660964/96334324-25b60700-1070-11eb-8d28-ac7e157ef3e9.png)
+
+![imagen](https://user-images.githubusercontent.com/71660964/96334271-c35d0680-106f-11eb-9f8c-37e87150bb27.png)
+
+![imagen](https://user-images.githubusercontent.com/71660964/96334310-0b7c2900-1070-11eb-897d-5ffc891c062b.png)
+
+queda el proyecto de esta manera 
+
+![imagen](https://user-images.githubusercontent.com/71660964/96334340-4c743d80-1070-11eb-8547-be91031972a6.png)
+
+Ahora vamos a crear una  **gh-page** 
+
+**_Esto crea una rama de código especial llamada gh-pages que es publicada en una ubicación especial_**
+
+![imagen](https://user-images.githubusercontent.com/71660964/96335111-48e3b500-1076-11eb-9dc0-283b5cd09880.png)
+
+Vemos como queda la rama y el respositorio
+![imagen](https://user-images.githubusercontent.com/71660964/96335220-77ae5b00-1077-11eb-8132-7670141a7a84.png)
+```sh
+ $ https://apaisgarcia.github.io/DiarioAlia/
+```
+Creamos en master el archivo README.md
+
+![imagen](https://user-images.githubusercontent.com/71660964/96335439-de804400-1078-11eb-8229-bcd55f7b8c01.png)
+
+![imagen](https://user-images.githubusercontent.com/71660964/96335600-1cca3300-107a-11eb-9bd3-bfbfddfb14eb.png)
+
+
+**Como podemos ver el enlace ?**
+![imagen](https://user-images.githubusercontent.com/71660964/96335636-64e95580-107a-11eb-83c0-f6eb188d5a0f.png)
+
+![imagen](https://user-images.githubusercontent.com/71660964/96335659-77638f00-107a-11eb-9801-bdfb56ec9a29.png)
+
+Y así queda el enlace si lo abres :
+![imagen](https://user-images.githubusercontent.com/71660964/96335749-08d30100-107b-11eb-8292-a81b14c1045d.png)
+
+**_**Anotación: En algunos ordenadores deja el logo a la izquierda y la escritura a la derecha._**# 
