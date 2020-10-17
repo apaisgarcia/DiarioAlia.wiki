@@ -324,5 +324,5 @@ Y así queda el enlace si lo abres :
 ![imagen](https://user-images.githubusercontent.com/71660964/96335749-08d30100-107b-11eb-8292-a81b14c1045d.png)
 
 ```sh
-**_**Anotación: En algunos ordenadores deja el logo a la izquierda y la escritura a la derecha._**
+**_Anotación: En algunos ordenadores deja el logo a la izquierda y la escritura a la derecha._**
 ```
