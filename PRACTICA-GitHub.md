@@ -329,4 +329,17 @@ Y así queda el enlace si lo abres :
 
 ## Repositorio Local
 
-Ahora vamos a actulizar la carpeta que tenemos en nuestro escritorio (repositorio remoto)
+Ahora vamos a actualizar la carpeta que tenemos en nuestro escritorio (repositorio remoto)
+
+
+![imagen](https://user-images.githubusercontent.com/71660964/96336299-0ecae100-107f-11eb-985f-3b42798531b8.png)
+
+Vemos lo que tenemos en la carpeta (los archivos)
+
+![imagen](https://user-images.githubusercontent.com/71660964/96336319-27d39200-107f-11eb-9b5c-2ea342cb402c.png)
+
+Y para ver que todo esté bien miramos el archivo README.md (podríamos revisar todo, pero el este archivo es pequeño y para lo que queremos ver es suficiente)
+
+![imagen](https://user-images.githubusercontent.com/71660964/96336335-48035100-107f-11eb-8bc0-da505af6e83f.png)
+
+
