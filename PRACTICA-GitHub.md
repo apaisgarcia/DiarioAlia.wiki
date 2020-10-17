@@ -263,5 +263,18 @@ Queda así GitHub
 
 ![imagen](https://user-images.githubusercontent.com/71660964/96287462-45065300-0fe2-11eb-8f42-c14b57c442fa.png)
 
-# estoy en el 48
+Borramos la rama bugfix desde GitHub
+
+![imagen](https://user-images.githubusercontent.com/71660964/96334102-80e6fa00-106e-11eb-9f46-57359573eb28.png)
+
+Queda de esta manera..
+
+![imagen](https://user-images.githubusercontent.com/71660964/96334123-9c520500-106e-11eb-8505-057d541291ae.png)
+
+_Observamos que deja la opción de restaurarla, si quisieramos en algún momento hacerlo_
+
+Creamos una etiqueta v1.2
+![imagen](https://user-images.githubusercontent.com/71660964/96334178-fd79d880-106e-11eb-8c02-dda9a0a15779.png)
+Vemos como queda
+![imagen](https://user-images.githubusercontent.com/71660964/96334190-1d110100-106f-11eb-90c6-c8924fc139c6.png)
 
