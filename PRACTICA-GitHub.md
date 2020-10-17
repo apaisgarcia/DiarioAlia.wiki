@@ -326,3 +326,7 @@ Y así queda el enlace si lo abres :
 ```sh
 **Anotación: En algunos ordenadores deja el logo a la izquierda y la escritura a la derecha.
 ```
+
+## Repositorio Local
+
+Ahora vamos a actulizar la carpeta que tenemos en nuestro escritorio (repositorio remoto)
