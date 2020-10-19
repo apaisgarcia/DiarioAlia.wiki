@@ -362,3 +362,7 @@ ahora volvemos a master y realizamos un cambio en el css , le pongo que quiero e
 Arreglamos el conflicto
 
 ![imagen](https://user-images.githubusercontent.com/71660964/96490885-be4fb100-1241-11eb-8b57-8052fbf1b624.png)
+
+Y vemos como queda desde GitHub
+
+![imagen](https://user-images.githubusercontent.com/71660964/96491344-649bb680-1242-11eb-8d77-f5566782f60b.png)
