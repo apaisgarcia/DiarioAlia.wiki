@@ -372,3 +372,8 @@ Actualizamos el DOCUMENT.md
 ![imagen](https://user-images.githubusercontent.com/71660964/96491946-2eab0200-1243-11eb-90b3-69ff44421ef8.png)
 
 ![imagen](https://user-images.githubusercontent.com/71660964/96492043-526e4800-1243-11eb-9331-81dc72765f30.png)
+
+Revisamos
+
+![imagen](https://user-images.githubusercontent.com/71660964/96492894-96158180-1244-11eb-86aa-43bb8bf4b449.png)
+
