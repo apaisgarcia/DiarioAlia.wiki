@@ -366,3 +366,9 @@ Arreglamos el conflicto
 Y vemos como queda desde GitHub
 
 ![imagen](https://user-images.githubusercontent.com/71660964/96491344-649bb680-1242-11eb-8d77-f5566782f60b.png)
+
+Actualizamos el DOCUMENT.md
+
+![imagen](https://user-images.githubusercontent.com/71660964/96491946-2eab0200-1243-11eb-90b3-69ff44421ef8.png)
+
+![imagen](https://user-images.githubusercontent.com/71660964/96492043-526e4800-1243-11eb-9331-81dc72765f30.png)
