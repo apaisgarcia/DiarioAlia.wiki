@@ -341,6 +341,9 @@ Vemos lo que tenemos en la carpeta (los archivos)
 Y para ver que todo esté bien miramos el archivo README.md (podríamos revisar todo, pero el este archivo es pequeño y para lo que queremos ver es suficiente)
 
 ![imagen](https://user-images.githubusercontent.com/71660964/96336335-48035100-107f-11eb-8bc0-da505af6e83f.png)
+
+## Generando conflictos
+
 Ahora vamos a realizar cambios para tener conflictos
 
 creamos una nueva rama y realizamos cambios sobre el color de la página
@@ -354,7 +357,7 @@ ahora volvemos a master y realizamos un cambio en el css , le pongo que quiero e
 
 ![imagen](https://user-images.githubusercontent.com/71660964/96489296-8e9fa980-123f-11eb-9848-be6d192352ae.png)
 
-## Generando conflictos
+
 
 Arreglamos el conflicto
 
