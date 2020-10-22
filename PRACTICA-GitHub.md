@@ -406,7 +406,8 @@ Ahora vemos como aparece en la página https://github.com/ejgutierrez74/
 
 ![imagen](https://user-images.githubusercontent.com/71660964/96892714-34465900-148a-11eb-936a-c3d74d08766a.png)
 
-Clonamos un proyecto
+## Clonamos un proyecto
+
 
 Creamos una carpeta en el pc llamada proyecto_eduardo
 
