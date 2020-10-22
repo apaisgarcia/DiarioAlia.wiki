@@ -386,3 +386,45 @@ Haremos una prueba a este respositorio
 
 https://github.com/ejgutierrez74/billiards
 
+Vamos a fork del repositorio ...
+![imagen](https://user-images.githubusercontent.com/71660964/96890821-517a2800-1488-11eb-8e7a-1c43d6abc6ab.png)
+
+![imagen](https://user-images.githubusercontent.com/71660964/96890918-7078ba00-1488-11eb-9b63-df3b4433ecd1.png)
+
+![imagen](https://user-images.githubusercontent.com/71660964/96891924-6c00d100-1489-11eb-8932-01173f165ddb.png)
+
+Propongo un cambio
+
+![imagen](https://user-images.githubusercontent.com/71660964/96892374-e0d40b00-1489-11eb-9997-718b9b979d5a.png)
+![imagen](https://user-images.githubusercontent.com/71660964/96892491-fcd7ac80-1489-11eb-8bf1-f2d49a490c58.png)
+
+Creo un pull request
+
+![imagen](https://user-images.githubusercontent.com/71660964/96892601-15e05d80-148a-11eb-9008-3a371fc87d00.png)
+
+Ahora vemos como aparece en la página https://github.com/ejgutierrez74/
+
+![imagen](https://user-images.githubusercontent.com/71660964/96892714-34465900-148a-11eb-936a-c3d74d08766a.png)
+
+Clonamos un proyecto
+
+Creamos una carpeta en el pc llamada proyecto_eduardo
+
+![imagen](https://user-images.githubusercontent.com/71660964/96893688-4379d680-148b-11eb-9cd8-9ad4fd029f4c.png)
+
+![imagen](https://user-images.githubusercontent.com/71660964/96895176-6e185f00-148c-11eb-886e-19e5ece3bd4c.png)
+![imagen](https://user-images.githubusercontent.com/71660964/96895599-dc5d2180-148c-11eb-8c86-9f60fe87e657.png)
+
+``` sh
+ $ git log --oneline --decorate
+```
+![imagen](https://user-images.githubusercontent.com/71660964/96895250-85efe300-148c-11eb-8ad6-6972b87434a9.png)
+
+![imagen](https://user-images.githubusercontent.com/71660964/96895670-ef6ff180-148c-11eb-9a58-3a0acc2a766f.png)
+
+añado un commit
+![imagen](https://user-images.githubusercontent.com/71660964/96895828-23e3ad80-148d-11eb-8ab3-9aa4c4096a6a.png)
+
+lo subo a mi proyecto
+
+![imagen](https://user-images.githubusercontent.com/71660964/96895955-48d82080-148d-11eb-96f3-36fadea94430.png)
