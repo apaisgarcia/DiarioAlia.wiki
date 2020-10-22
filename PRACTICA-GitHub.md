@@ -428,3 +428,7 @@ añado un commit
 lo subo a mi proyecto
 
 ![imagen](https://user-images.githubusercontent.com/71660964/96895955-48d82080-148d-11eb-96f3-36fadea94430.png)
+
+Y observo los cambios desde GitHub
+
+![imagen](https://user-images.githubusercontent.com/71660964/96896241-92287000-148d-11eb-86fb-96d1171f77af.png)
