@@ -376,4 +376,13 @@ Actualizamos el DOCUMENT.md
 Revisamos
 
 ![imagen](https://user-images.githubusercontent.com/71660964/96492894-96158180-1244-11eb-86aa-43bb8bf4b449.png)
+## Fork
+
+_**¿qué es ? **_
+
+Cuando haces un fork de un repositorio, se crea un nuevo repositorio en tu cuenta.
+
+Haremos una prueba a este respositorio
+
+https://github.com/ejgutierrez74/billiards
 
