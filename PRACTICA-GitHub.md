@@ -408,7 +408,7 @@ Ahora vemos como aparece en la página https://github.com/ejgutierrez74/
 
 ##Opciones para bajar un proyecto
 
-### clonamos un proyecto
+### Clonamos un proyecto
 
 ![imagen](https://user-images.githubusercontent.com/71660964/96896743-2a265980-148e-11eb-8db7-acd78f8d55ab.png)
 
@@ -421,6 +421,7 @@ Creamos una carpeta en el pc llamada proyecto_eduardo
 ![imagen](https://user-images.githubusercontent.com/71660964/96895176-6e185f00-148c-11eb-886e-19e5ece3bd4c.png)
 ![imagen](https://user-images.githubusercontent.com/71660964/96895599-dc5d2180-148c-11eb-8c86-9f60fe87e657.png)
 
+y ahora continuariamos ...
 ``` sh
  $ git log --oneline --decorate
 ```
