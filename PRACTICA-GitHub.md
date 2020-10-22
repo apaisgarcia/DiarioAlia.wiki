@@ -406,12 +406,17 @@ Ahora vemos como aparece en la página https://github.com/ejgutierrez74/
 
 ![imagen](https://user-images.githubusercontent.com/71660964/96892714-34465900-148a-11eb-936a-c3d74d08766a.png)
 
-## Clonamos un proyecto
+##Opciones para bajar un proyecto
 
+### clonamos un proyecto
+
+![imagen](https://user-images.githubusercontent.com/71660964/96896743-2a265980-148e-11eb-8db7-acd78f8d55ab.png)
 
 Creamos una carpeta en el pc llamada proyecto_eduardo
 
 ![imagen](https://user-images.githubusercontent.com/71660964/96893688-4379d680-148b-11eb-9cd8-9ad4fd029f4c.png)
+
+### Bajamos un proyecto a nuestro pc
 
 ![imagen](https://user-images.githubusercontent.com/71660964/96895176-6e185f00-148c-11eb-886e-19e5ece3bd4c.png)
 ![imagen](https://user-images.githubusercontent.com/71660964/96895599-dc5d2180-148c-11eb-8c86-9f60fe87e657.png)
