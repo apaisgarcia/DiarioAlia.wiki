@@ -22,7 +22,10 @@ $ git commit -m "Esqueleto básico index.html"
 
 ```
 **git add** -> realiza seguimiento
-**git commit** -> hacemos el commit **-m **-> para dejar un comentario
+
+**git commit** -> hacemos el commit 
+
+**m** -> para dejar un comentario
 
 ### Aquí subimos a GitHub los commits que creamos
 ```sh
