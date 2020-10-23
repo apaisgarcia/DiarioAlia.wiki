@@ -153,7 +153,7 @@ $ git push origin master
 
 ![imagen](https://user-images.githubusercontent.com/71660964/96244408-52055100-0fa6-11eb-93eb-673285a5cff7.png)
 
-_**Etiquetas -> Se utilizan para marcar puntos específicos del historial como importantes**_
+_**Etiquetas -> Se utilizan para marcar puntos específicos del historial como importantes, por ejempo las versiones de tu programa**_
 
 ```sh
 $ git tag -a v1.0 -m "Versión 1.0"
@@ -246,9 +246,13 @@ Hago una modificación en el archivo style.css  (elimino los comentarios de  bor
 ![imagen](https://user-images.githubusercontent.com/71660964/96284260-9fe97b80-0fdd-11eb-9f30-e6a8f257489e.png)
 
 ![imagen](https://user-images.githubusercontent.com/71660964/96284522-f8b91400-0fdd-11eb-824f-260f4c4b9bb9.png)
+
 Hago un cambio en el index.html , Pongo como título "Diari Alia"
+
 ![imagen](https://user-images.githubusercontent.com/71660964/96284747-5188ac80-0fde-11eb-89a2-201e5d0010cb.png)
+
 y creo el commit
+
 ![imagen](https://user-images.githubusercontent.com/71660964/96284893-83017800-0fde-11eb-8ee0-452b5c5d4bcf.png)
 
 elimino la C (del copyrigth ) y cambio el año 2012 por 2018
@@ -268,6 +272,7 @@ Creamos una etiqueta con la versión 1.1
 y lo confirmo 
 
 ![imagen](https://user-images.githubusercontent.com/71660964/96287402-2acc7500-0fe2-11eb-81b2-426075476b12.png)
+
 Queda así GitHub
 
 ![imagen](https://user-images.githubusercontent.com/71660964/96287462-45065300-0fe2-11eb-8f42-c14b57c442fa.png)
@@ -322,7 +327,7 @@ Creamos en master el archivo README.md
 ![imagen](https://user-images.githubusercontent.com/71660964/96335600-1cca3300-107a-11eb-9bd3-bfbfddfb14eb.png)
 
 
-**Como podemos ver el enlace ?**
+**Cómo podemos ver el enlace ?**
 
 ![imagen](https://user-images.githubusercontent.com/71660964/96335636-64e95580-107a-11eb-83c0-f6eb188d5a0f.png)
 
@@ -387,7 +392,7 @@ Revisamos
 ![imagen](https://user-images.githubusercontent.com/71660964/96492894-96158180-1244-11eb-86aa-43bb8bf4b449.png)
 ## Fork
 
-_**¿qué es ? **_
+_**¿qué es ?**_
 
 Cuando haces un fork de un repositorio, se crea un nuevo repositorio en tu cuenta.
 
@@ -396,6 +401,7 @@ Haremos una prueba a este respositorio
 https://github.com/ejgutierrez74/billiards
 
 Vamos a fork del repositorio ...
+
 ![imagen](https://user-images.githubusercontent.com/71660964/96890821-517a2800-1488-11eb-8e7a-1c43d6abc6ab.png)
 
 ![imagen](https://user-images.githubusercontent.com/71660964/96890918-7078ba00-1488-11eb-9b63-df3b4433ecd1.png)
@@ -431,6 +437,7 @@ Creamos una carpeta en el pc llamada proyecto_eduardo
 ![imagen](https://user-images.githubusercontent.com/71660964/96895599-dc5d2180-148c-11eb-8c86-9f60fe87e657.png)
 
 y ahora continuariamos ...
+
 ``` sh
  $ git log --oneline --decorate
 ```
@@ -439,6 +446,7 @@ y ahora continuariamos ...
 ![imagen](https://user-images.githubusercontent.com/71660964/96895670-ef6ff180-148c-11eb-9a58-3a0acc2a766f.png)
 
 añado un commit
+
 ![imagen](https://user-images.githubusercontent.com/71660964/96895828-23e3ad80-148d-11eb-8ab3-9aa4c4096a6a.png)
 
 lo subo a mi proyecto
